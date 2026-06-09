@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #080C14;
+  color: #F8FAFC;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom sky-blue intro animation keyframes */
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes skyglow {
+  0%, 100% { opacity: 0.4; filter: drop-shadow(0 0 15px rgba(56, 189, 248, 0.4)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 35px rgba(56, 189, 248, 0.8)); }
+}
+
+@keyframes orbitspin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.05); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes orbitreverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes textpulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+@keyframes particlefloat {
+  0% { transform: translateY(10px) rotate(0deg); opacity: 0.3; }
+  50% { transform: translateY(-30px) rotate(180deg); opacity: 0.9; }
+  100% { transform: translateY(10px) rotate(360deg); opacity: 0.3; }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
+
+.animate-skyglow {
+  animation: skyglow 3s ease-in-out infinite;
+}
+
+.animate-orbitspin {
+  animation: orbitspin 25s linear infinite;
+}
+
+.animate-orbitreverse {
+  animation: orbitreverse 18s linear infinite;
+}
+
+.animate-textpulse {
+  animation: textpulse 2s ease-in-out infinite;
+}
+
+.animate-particle-1 {
+  animation: particlefloat 6s ease-in-out infinite;
+}
+.animate-particle-2 {
+  animation: particlefloat 8s ease-in-out infinite 1s;
+}
+.animate-particle-3 {
+  animation: particlefloat 5s ease-in-out infinite 2s;
+}
+.animate-particle-4 {
+  animation: particlefloat 7s ease-in-out infinite 3.5s;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0D1527;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

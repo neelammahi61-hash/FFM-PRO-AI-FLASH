@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FFM PRO AI v3.5 FLASH",
+  "description": "An interactive AI-powered freelancing copilot for FFM, tracking roadmaps, generating proposals/cold emails, roleplaying client negotiations, and calculating deal pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
